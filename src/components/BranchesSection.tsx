@@ -48,7 +48,7 @@ export function BranchesSection() {
           </div>
           <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-4 py-2 text-xs font-semibold text-emerald-300">
             <Navigation className="h-3.5 w-3.5" />
-            <span>1-Click Google Maps Navigation</span>
+            <span>Google Maps Navigation</span>
           </span>
         </motion.div>
 

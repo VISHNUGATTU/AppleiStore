@@ -186,7 +186,7 @@ export function HeroSection() {
             className="inline-flex items-center gap-2 rounded-full border border-[#2997FF]/30 bg-[#2997FF]/10 px-4 py-2 text-xs font-semibold text-[#75BDFF] transition hover:bg-[#2997FF]/20 cursor-pointer"
           >
             <Mail className="h-3.5 w-3.5" />
-            <span>1-Click Mail Owner</span>
+            <span>Mail Owner</span>
           </motion.button>
           <motion.button
             whileHover={{ scale: 1.04 }}

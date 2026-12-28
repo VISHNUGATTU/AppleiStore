@@ -212,7 +212,7 @@ export function QuoteBagDrawer({
                     className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#0071E3] py-3.5 text-sm font-semibold text-white shadow-[0_0_24px_rgba(0,113,227,0.45)] transition hover:bg-[#147CE5] cursor-pointer"
                   >
                     <Mail className="h-4 w-4" />
-                    <span>1-Click Mail to {STORE_CONFIG.ownerName}</span>
+                    <span>Mail to {STORE_CONFIG.ownerName}</span>
                   </motion.button>
 
                   <div className="grid grid-cols-2 gap-2">
