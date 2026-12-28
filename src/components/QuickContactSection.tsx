@@ -294,7 +294,7 @@ export function QuickContactSection() {
                 type="text"
                 value={deviceModel}
                 onChange={(e) => setDeviceModel(e.target.value)}
-                placeholder="e.g., iPhone 17 Pro Max 256GB or MacBook Pro M5 Screen Repair"
+                placeholder="e.g., iPhone 18 Pro Max Burgundy 256GB or AirPods Silicone Case"
                 className="mt-1.5 w-full rounded-xl border border-white/12 bg-white/[0.04] px-4 py-3 text-sm text-white placeholder-zinc-500 outline-none transition focus:border-[#2997FF] focus:bg-white/[0.07]"
               />
             </div>
@@ -308,7 +308,7 @@ export function QuickContactSection() {
                 rows={3}
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
-                placeholder="Tell Akhilesh Yadav what you're looking for, preferred color, repair issue, or preferred pickup time..."
+                placeholder={`Tell ${STORE_CONFIG.ownerName} what you're looking for, preferred color, repair issue, or Hyderabad branch...`}
                 className="mt-1.5 w-full resize-none rounded-xl border border-white/12 bg-white/[0.04] px-4 py-3 text-sm text-white placeholder-zinc-500 outline-none transition focus:border-[#2997FF] focus:bg-white/[0.07]"
               />
             </div>

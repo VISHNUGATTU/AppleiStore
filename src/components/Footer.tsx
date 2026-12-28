@@ -53,12 +53,12 @@ export function Footer() {
               Sales Lineup
             </h4>
             <ul className="mt-3 space-y-2 text-xs">
-              <li><a href="#sales" className="hover:text-white">iPhone Pro & Air</a></li>
-              <li><a href="#sales" className="hover:text-white">MacBook Pro & Air</a></li>
-              <li><a href="#sales" className="hover:text-white">iPad Pro & Accessories</a></li>
-              <li><a href="#sales" className="hover:text-white">Apple Watch & AirPods</a></li>
-              <li><a href="#trade-in" className="hover:text-white">Instant Trade-In</a></li>
-              <li><a href="#programs" className="hover:text-white">0% EMI & B2B Orders</a></li>
+              <li><a href="#sales" className="hover:text-white">iPhone 18 Pro & Duo</a></li>
+              <li><a href="#sales" className="hover:text-white">MacBook Pro, Air & Neo</a></li>
+              <li><a href="#sales" className="hover:text-white">iPad Pro, Air & mini</a></li>
+              <li><a href="#sales" className="hover:text-white">Watch Ultra 4 & Series 12</a></li>
+              <li><a href="#sales" className="hover:text-white">AirPods & Silicone Cases</a></li>
+              <li><a href="#branches" className="hover:text-white">Hyderabad Branches (Maps)</a></li>
             </ul>
           </div>
 

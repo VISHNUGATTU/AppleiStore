@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { BranchesSection } from './components/BranchesSection';
 import { ContactToast } from './components/ContactToast';
 import { FloatingContactDock } from './components/FloatingContactDock';
 import { Footer } from './components/Footer';
@@ -53,6 +54,7 @@ export default function App() {
         <TradeInCalculator bagIds={bagIds} onToggleBagItem={handleToggleBagItem} />
         <SalesProgramsSection />
         <ServiceRepairLab bagIds={bagIds} onToggleBagItem={handleToggleBagItem} />
+        <BranchesSection />
         <TestimonialsSection />
         <QuickContactSection />
       </main>

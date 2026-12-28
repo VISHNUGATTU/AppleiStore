@@ -15,21 +15,22 @@ import { STORE_CONFIG } from '../config/storeConfig';
 import { callStoreOwner, sendOwnerEmail, whatsappStoreOwner } from '../utils/contactActions';
 
 const MARQUEE_ITEMS = [
-  'iPhone 17 Pro Max',
+  'iPhone 18 Pro Max · Burgundy',
+  'iPhone Duo Foldable',
   'iPhone Air',
-  'MacBook Pro M5',
-  'MacBook Air M4 / M5',
-  'iPad Pro Tandem OLED',
-  'Apple Watch Ultra 3',
-  'AirPods Pro 3',
-  'OLED Screen & Battery Service',
+  'MacBook Pro M6 / M5 Pro',
+  'MacBook Air M5',
+  'MacBook Neo',
+  'iMac 24" 7 Colors',
+  'iPad Pro M5 OLED',
+  'Apple Watch Ultra 4 & Series 12',
+  'AirPods Pro 3 & Max 2',
+  'AirPods Silicone Protective Casing',
   'Logic Board Micro-Soldering',
   'Liquid Damage Rescue',
-  'Secure Data Recovery',
   '0% No-Cost EMI (INR)',
-  'Instant Trade-In Up to ₹78,000',
-  'AppleCare+ & GST B2B Billing',
-  'Doorstep Pickup & Drop',
+  'Instant Trade-In Up to ₹92,000',
+  '4 Hyderabad Branches',
 ];
 
 const HERO_PILLARS = [
@@ -48,7 +49,7 @@ const HERO_PILLARS = [
   {
     icon: RefreshCw,
     label: 'Instant Trade-In',
-    sub: 'Up to ₹78,000 exchange credit',
+    sub: 'Up to ₹92,000 exchange credit',
     color: 'text-[#D4B996]',
   },
   {
