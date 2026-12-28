@@ -10,7 +10,10 @@ import {
   Send,
   UserCheck,
 } from 'lucide-react';
-import { STORE_CONFIG } from '../config/storeConfig';
+import {
+  buildGoogleMapsDirectionsUrl,
+  STORE_CONFIG,
+} from '../config/storeConfig';
 import {
   callStoreOwner,
   sendOwnerEmail,
@@ -379,12 +382,20 @@ export function QuickContactSection() {
                 <div className="flex items-start gap-3">
                   <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#5EB0FF]" />
                   <div>
-                    <p className="font-semibold text-white">Showroom & Repair Lab</p>
-                    <p className="mt-0.5 text-xs leading-relaxed text-zinc-400">
+                    <p className="font-semibold text-white">Main Branch & Repair Lab</p>
+                    <a
+                      href={buildGoogleMapsDirectionsUrl(STORE_CONFIG.storeMainMapsDestination)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-0.5 block text-xs leading-relaxed text-zinc-400 transition hover:text-[#64B5FF]"
+                    >
                       {STORE_CONFIG.storeAddress}
                       <br />
                       {STORE_CONFIG.storeCity}
-                    </p>
+                      <span className="mt-1 inline-block font-semibold text-[#5EB0FF]">
+                        Open Directions in Google Maps →
+                      </span>
+                    </a>
                   </div>
                 </div>
 

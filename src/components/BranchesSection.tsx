@@ -63,11 +63,21 @@ export function BranchesSection() {
                 viewport={{ once: true, amount: 0.1 }}
                 transition={{ duration: 0.5, delay: Math.min(idx * 0.06, 0.24) }}
                 whileHover={{ y: -4 }}
-                className="group relative flex flex-col justify-between overflow-hidden rounded-[28px] border border-white/[0.09] bg-[#0C0E14] p-6 transition-colors hover:border-[#2997FF]/45"
+                className={`group relative flex flex-col justify-between overflow-hidden rounded-[28px] border p-6 transition-colors ${
+                  branch.isMain
+                    ? 'border-[#D4B996]/55 bg-gradient-to-br from-[#14131A] via-[#0E1017] to-[#0B0C11] shadow-[0_0_50px_rgba(212,185,150,0.12)] hover:border-[#D4B996]'
+                    : 'border-white/[0.09] bg-[#0C0E14] hover:border-[#2997FF]/45'
+                }`}
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="rounded-full border border-[#2997FF]/30 bg-[#0071E3]/15 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#75BDFF]">
+                    <span
+                      className={`rounded-full border px-3 py-1 text-[10px] font-semibold uppercase tracking-wider ${
+                        branch.isMain
+                          ? 'border-[#D4B996]/50 bg-[#D4B996]/15 text-[#F0D9B5]'
+                          : 'border-[#2997FF]/30 bg-[#0071E3]/15 text-[#75BDFF]'
+                      }`}
+                    >
                       {branch.tag}
                     </span>
                     <span className="inline-flex items-center gap-1 text-xs font-medium text-zinc-400">
@@ -93,6 +103,18 @@ export function BranchesSection() {
                     </p>
                     <p className="mt-1 pl-6 text-xs text-zinc-500">Landmark: {branch.landmark}</p>
                   </a>
+
+                  {branch.mapsPlaceUrl && (
+                    <a
+                      href={branch.mapsPlaceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-2 inline-flex items-center gap-1 pl-6 text-[11px] font-semibold text-[#D4B996] underline-offset-4 hover:underline"
+                    >
+                      <span>View Official Google Maps Store Pin</span>
+                      <ArrowUpRight className="h-3 w-3" />
+                    </a>
+                  )}
 
                   <div className="mt-4 flex flex-wrap gap-1.5 border-t border-white/[0.07] pt-4">
                     {branch.services.map((srv) => (
